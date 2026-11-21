@@ -1,5 +1,7 @@
 # mod-temucraft-siege-of-orgrimmar
 
+> **This module has moved into [mod-temucraft-instances](https://github.com/Temucraft/mod-temucraft-instances).** This repository is kept read-only for its history. Don't install both: use mod-temucraft-instances.
+
 Boss and trash scripts for Siege of Orgrimmar (Mists of Pandaria raid): all fourteen encounters from Immerseus to Garrosh Hellscream.
 
 The scripts are the LegionCore 7.3.5 scripts for Siege of Orgrimmar (map 1136), ported to AzerothCore 3.3.5a. LegionCore is a
